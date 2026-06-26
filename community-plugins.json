@@ -25690,6 +25690,13 @@
     "repo": "winboost/obsidian-qmd-semantic-search"
   },
   {
+    "id": "qmg",
+    "name": "Quantum Memory Graph",
+    "author": "Coinkong",
+    "description": "Store and recall vault knowledge using quantum-optimized memory graphs. #1 on LongMemEval.",
+    "repo": "Dustin-a11y/obsidian-qmg"
+  },
+  {
     "id": "archivist",
     "name": "Archivist",
     "author": "Marcus Breiden",
